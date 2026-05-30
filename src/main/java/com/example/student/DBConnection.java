@@ -7,7 +7,7 @@ public class DBConnection {
 
     private static final String URL      = "jdbc:postgresql://localhost:5432/studentdb";
     private static final String USER     = "postgres";
-    private static final String PASSWORD = "your_password"; // <-- replace with your PostgreSQL password
+    private static final String PASSWORD = "cat3131"; //
 
     public static Connection connect() {
         try {
